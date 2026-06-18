@@ -1,0 +1,175 @@
+{
+  "rules": [
+
+    {
+      "name": "SQL Injection - Basic Keywords",
+      "pattern": "\\b(union|select|insert|update|delete|drop|truncate|alter|create|replace)\\b",
+      "weight": 5
+    },
+    {
+      "name": "SQL Injection - Auth Bypass",
+      "pattern": "(('|%27).*(or|and).*(=|like)|or\\s+1\\s*=\\s*1|or\\s+'1'\\s*=\\s*'1|admin'\\s*--|'\\s*;\\s*--)",
+      "weight": 8
+    },
+    {
+      "name": "SQL Injection - Comment Obfuscation",
+      "pattern": "(/\\*.*\\*/|--\\s|#\\s*$|;\\s*--)",
+      "weight": 6
+    },
+    {
+      "name": "SQL Injection - Union Select",
+      "pattern": "union.{0,20}select",
+      "weight": 10
+    },
+    {
+      "name": "SQL Injection - Stacked Queries",
+      "pattern": ";\\s*(select|insert|update|delete|drop|exec)",
+      "weight": 9
+    },
+    {
+      "name": "SQL Injection - Encoded",
+      "pattern": "(%27|%22|%3B|%2D%2D|%23)",
+      "weight": 5
+    },
+    {
+      "name": "SQL Injection - Time-based Blind",
+      "pattern": "(sleep\\s*\\(|waitfor\\s+delay|benchmark\\s*\\()",
+      "weight": 9
+    },
+
+    {
+      "name": "XSS - Script Tag",
+      "pattern": "<\\s*script[^>]*>.*?<\\s*/\\s*script\\s*>",
+      "weight": 8
+    },
+    {
+      "name": "XSS - Inline Event Handlers",
+      "pattern": "\\bon\\w+\\s*=\\s*[\"']?\\s*(alert|confirm|prompt|eval|document|window)",
+      "weight": 8
+    },
+    {
+      "name": "XSS - JavaScript URI",
+      "pattern": "javascript\\s*:",
+      "weight": 7
+    },
+    {
+      "name": "XSS - Data URI",
+      "pattern": "data\\s*:\\s*text/html",
+      "weight": 7
+    },
+    {
+      "name": "XSS - Encoded Script",
+      "pattern": "(%3Cscript|%3c%73%63%72%69%70%74|&#x3C;script|&lt;script)",
+      "weight": 7
+    },
+    {
+      "name": "XSS - DOM Sinks",
+      "pattern": "(document\\.write|document\\.cookie|window\\.location|eval\\s*\\(|innerHTML\\s*=)",
+      "weight": 8
+    },
+    {
+      "name": "XSS - SVG/IMG Injection",
+      "pattern": "<\\s*(svg|img|body|iframe)[^>]*(onload|onerror|onclick)\\s*=",
+      "weight": 8
+    },
+
+    {
+      "name": "CSRF - Forged Origin",
+      "pattern": "(x-forwarded-for.*127\\.0\\.0\\.1|referer:\\s*$|origin:\\s*null)",
+      "weight": 5
+    },
+    {
+      "name": "CSRF - Missing Token Pattern",
+      "pattern": "(csrf_token=(&|$)|_token=(&|$)|authenticity_token=(&|$))",
+      "weight": 4
+    },
+    {
+      "name": "CSRF - Suspicious Referer",
+      "pattern": "referer:\\s*https?://(?!.*your-domain\\.com)(.*)(login|transfer|payment|admin|delete|update)",
+      "weight": 5
+    },
+
+    {
+      "name": "Path Traversal - Basic",
+      "pattern": "(\\.\\./|\\.\\.\\\\ |%2e%2e%2f|%2e%2e/|\\.%2e/|%2e\\./)",
+      "weight": 7
+    },
+    {
+      "name": "Path Traversal - System Files",
+      "pattern": "(etc/passwd|etc/shadow|etc/hosts|proc/self|windows/system32|win\\.ini|boot\\.ini)",
+      "weight": 10
+    },
+    {
+      "name": "Path Traversal - Encoded",
+      "pattern": "(%252e%252e|%c0%ae%c0%ae|%uff0e%uff0e)",
+      "weight": 8
+    },
+
+    {
+      "name": "Command Injection - Shell Operators",
+      "pattern": "(;\\s*\\w|&&|\\|\\||`[^`]+`|\\$\\([^)]+\\))",
+      "weight": 7
+    },
+    {
+      "name": "Command Injection - System Commands",
+      "pattern": "\\b(whoami|passwd|ls\\s+-|cat\\s+/|wget\\s+|curl\\s+http|nc\\s+-|nmap\\s+|ping\\s+-|id\\s*;|uname\\s+-)",
+      "weight": 9
+    },
+    {
+      "name": "Command Injection - Windows Commands",
+      "pattern": "\\b(cmd\\.exe|powershell|net\\s+user|ipconfig|systeminfo|tasklist|reg\\s+query)",
+      "weight": 9
+    },
+
+    {
+      "name": "Remote Code Execution - PHP",
+      "pattern": "(eval\\s*\\(|base64_decode\\s*\\(|system\\s*\\(|exec\\s*\\(|passthru\\s*\\(|shell_exec\\s*\\()",
+      "weight": 10
+    },
+    {
+      "name": "Remote Code Execution - Template Injection",
+      "pattern": "(\\{\\{.*\\}\\}|\\{%.*%\\}|\\$\\{.*\\})",
+      "weight": 7
+    },
+    {
+      "name": "Remote Code Execution - File Include",
+      "pattern": "(include\\s*\\(|require\\s*\\(|include_once|require_once).*(http://|https://|ftp://|//)",
+      "weight": 10
+    },
+
+    {
+      "name": "XXE Injection",
+      "pattern": "(<!ENTITY|SYSTEM\\s+[\"']|PUBLIC\\s+[\"']|<!DOCTYPE[^>]+\\[)",
+      "weight": 9
+    },
+
+    {
+      "name": "SSRF - Internal Network",
+      "pattern": "(http|https|ftp|file|dict|gopher|sftp)://\\s*(127\\.0\\.0\\.1|localhost|0\\.0\\.0\\.0|169\\.254\\.|192\\.168\\.|10\\.|172\\.(1[6-9]|2[0-9]|3[01])\\.|metadata\\.google)",
+      "weight": 9
+    },
+
+    {
+      "name": "Scanner / Automated Attack",
+      "pattern": "(sqlmap|nikto|nmap|masscan|acunetix|nessus|burpsuite|hydra|dirbuster|gobuster|wfuzz)",
+      "weight": 8
+    },
+    {
+      "name": "Malicious User-Agent",
+      "pattern": "user-agent:\\s*(python-requests/|curl/|wget/|libwww-perl|zgrab|go-http-client|dirbuster)",
+      "weight": 3
+    },
+
+    {
+      "name": "Sensitive File Access",
+      "pattern": "(\\.env|\\.git/|wp-config\\.php|config\\.php|\\.htaccess|\\.ssh/|id_rsa|authorized_keys)",
+      "weight": 8
+    },
+    {
+      "name": "Backup File Probing",
+      "pattern": "\\.(bak|old|backup|tmp|orig|copy|sql|dump|tar|gz|zip)($|\\?)",
+      "weight": 5
+    }
+
+  ]
+}

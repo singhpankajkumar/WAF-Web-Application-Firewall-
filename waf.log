@@ -1,0 +1,896 @@
+2026-04-10 09:58:10,211 - BLOCKED REQUEST: SELECT * FROM users
+2026-04-10 09:58:25,871 - BLOCKED REQUEST: SELECT * FROM users
+2026-04-10 09:58:50,712 - BLOCKED REQUEST: SELECT * FROM users
+2026-04-10 09:59:44,712 - BLOCKED REQUEST: SELECT * FROM users
+2026-04-10 10:01:29,592 - BLOCKED REQUEST: SELECT * FROM users
+2026-04-10 10:12:02,243 - RATE LIMITED: 127.0.0.1
+2026-04-10 10:12:02,433 - RATE LIMITED: 127.0.0.1
+2026-04-10 10:12:02,585 - RATE LIMITED: 127.0.0.1
+2026-04-10 10:12:02,817 - RATE LIMITED: 127.0.0.1
+2026-04-10 10:15:56,546 - BLOCKED: {'q': 'hello'}{'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'} from 127.0.0.1
+2026-04-10 10:15:58,853 - BLOCKED: {'q': 'hello'}{'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'} from 127.0.0.1
+2026-04-10 10:15:59,605 - BLOCKED: {'q': 'hello'}{'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'} from 127.0.0.1
+2026-04-10 10:15:59,805 - BLOCKED: {'q': 'hello'}{'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'} from 127.0.0.1
+2026-04-10 10:15:59,985 - BLOCKED: {'q': 'hello'}{'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'} from 127.0.0.1
+2026-04-10 10:16:00,164 - RATE LIMITED: 127.0.0.1
+2026-04-10 10:16:00,349 - RATE LIMITED: 127.0.0.1
+2026-04-10 10:16:00,509 - RATE LIMITED: 127.0.0.1
+2026-04-10 10:16:00,723 - RATE LIMITED: 127.0.0.1
+2026-04-10 10:16:03,172 - RATE LIMITED: 127.0.0.1
+2026-04-10 10:16:03,342 - RATE LIMITED: 127.0.0.1
+2026-04-10 10:16:03,502 - RATE LIMITED: 127.0.0.1
+2026-04-10 10:16:03,682 - RATE LIMITED: 127.0.0.1
+2026-04-10 10:16:03,906 - RATE LIMITED: 127.0.0.1
+2026-04-10 10:20:39,085 - RATE LIMITED: 127.0.0.1
+2026-04-10 10:20:39,351 - RATE LIMITED: 127.0.0.1
+2026-04-10 10:20:39,570 - RATE LIMITED: 127.0.0.1
+2026-04-10 10:21:38,732 - BLOCKED (7) ['SQL Injection', 'Suspicious Symbols'] from 127.0.0.1
+2026-04-10 10:21:50,924 - BLOCKED (7) ['SQL Injection', 'Suspicious Symbols'] from 127.0.0.1
+2026-04-10 10:21:53,656 - BLOCKED (7) ['SQL Injection', 'Suspicious Symbols'] from 127.0.0.1
+2026-04-10 10:22:19,770 - BLOCKED (7) ['XSS', 'Suspicious Symbols'] from 127.0.0.1
+2026-04-10 10:22:23,713 - BLOCKED (7) ['XSS', 'Suspicious Symbols'] from 127.0.0.1
+2026-04-10 10:22:29,177 - BLOCKED (7) ['XSS', 'Suspicious Symbols'] from 127.0.0.1
+2026-04-10 10:22:31,011 - BLOCKED (7) ['XSS', 'Suspicious Symbols'] from 127.0.0.1
+2026-04-10 11:48:56,444 - {"type": "allowed", "ip": "127.0.0.1", "score": 2, "rules": ["Suspicious Symbols"], "timestamp": 1775801936.4428608}
+2026-04-10 11:49:24,835 - {"type": "blocked", "ip": "127.0.0.1", "score": 7, "rules": ["SQL Injection", "Suspicious Symbols"], "timestamp": 1775801964.8350103}
+2026-04-10 11:50:24,016 - {"type": "allowed", "ip": "127.0.0.1", "score": 2, "rules": ["Suspicious Symbols"], "timestamp": 1775802024.0167968}
+2026-04-10 11:50:26,836 - {"type": "allowed", "ip": "127.0.0.1", "score": 2, "rules": ["Suspicious Symbols"], "timestamp": 1775802026.8367755}
+2026-04-10 11:50:28,477 - {"type": "allowed", "ip": "127.0.0.1", "score": 2, "rules": ["Suspicious Symbols"], "timestamp": 1775802028.4768908}
+2026-04-10 11:53:01,204 - {"type": "allowed", "ip": "127.0.0.1", "score": 2, "rules": ["Suspicious Symbols"], "timestamp": 1775802181.204722}
+2026-04-10 11:53:03,935 - {"type": "allowed", "ip": "127.0.0.1", "score": 2, "rules": ["Suspicious Symbols"], "timestamp": 1775802183.9351816}
+2026-04-10 11:54:06,504 - {"type": "allowed", "ip": "127.0.0.1", "score": 2, "rules": ["Suspicious Symbols"], "timestamp": 1775802246.5048993}
+2026-04-10 11:54:07,331 - {"type": "allowed", "ip": "127.0.0.1", "score": 2, "rules": ["Suspicious Symbols"], "timestamp": 1775802247.3309724}
+2026-04-10 11:54:07,496 - {"type": "allowed", "ip": "127.0.0.1", "score": 2, "rules": ["Suspicious Symbols"], "timestamp": 1775802247.4965906}
+2026-04-10 11:54:07,666 - {"type": "allowed", "ip": "127.0.0.1", "score": 2, "rules": ["Suspicious Symbols"], "timestamp": 1775802247.6666958}
+2026-04-10 11:54:07,841 - {"type": "allowed", "ip": "127.0.0.1", "score": 2, "rules": ["Suspicious Symbols"], "timestamp": 1775802247.8413303}
+2026-04-10 11:54:08,061 - {"type": "rate_limited", "ip": "127.0.0.1", "score": 0, "rules": [], "timestamp": 1775802248.061304}
+2026-04-10 11:54:09,881 - {"type": "rate_limited", "ip": "127.0.0.1", "score": 0, "rules": [], "timestamp": 1775802249.881357}
+2026-04-10 11:54:10,096 - {"type": "rate_limited", "ip": "127.0.0.1", "score": 0, "rules": [], "timestamp": 1775802250.0961585}
+2026-04-10 11:59:42,119 - {"type": "allowed", "ip": "127.0.0.1", "score": 2, "rules": ["Suspicious Symbols"], "timestamp": 1775802582.119799}
+2026-04-10 11:59:44,492 - {"type": "allowed", "ip": "127.0.0.1", "score": 2, "rules": ["Suspicious Symbols"], "timestamp": 1775802584.4923694}
+2026-04-10 11:59:44,844 - {"type": "allowed", "ip": "127.0.0.1", "score": 2, "rules": ["Suspicious Symbols"], "timestamp": 1775802584.844093}
+2026-04-10 11:59:45,008 - {"type": "allowed", "ip": "127.0.0.1", "score": 2, "rules": ["Suspicious Symbols"], "timestamp": 1775802585.0087755}
+2026-04-10 11:59:45,180 - {"type": "allowed", "ip": "127.0.0.1", "score": 2, "rules": ["Suspicious Symbols"], "timestamp": 1775802585.1799662}
+2026-04-10 11:59:45,337 - {"type": "rate_limited", "ip": "127.0.0.1", "score": 0, "rules": [], "timestamp": 1775802585.3376427}
+2026-04-10 11:59:45,517 - {"type": "rate_limited", "ip": "127.0.0.1", "score": 0, "rules": [], "timestamp": 1775802585.5174515}
+2026-04-10 11:59:45,664 - {"type": "rate_limited", "ip": "127.0.0.1", "score": 0, "rules": [], "timestamp": 1775802585.664242}
+2026-04-10 11:59:45,895 - {"type": "rate_limited", "ip": "127.0.0.1", "score": 0, "rules": [], "timestamp": 1775802585.8959062}
+2026-04-10 12:05:57,818 - {"type": "allowed", "ip": "127.0.0.1", "score": 2, "rules": ["Suspicious Symbols"], "timestamp": 1775802957.8178318}
+2026-04-10 12:06:01,547 - {"type": "allowed", "ip": "127.0.0.1", "score": 2, "rules": ["Suspicious Symbols"], "timestamp": 1775802961.5474463}
+2026-04-10 12:06:04,569 - {"type": "allowed", "ip": "127.0.0.1", "score": 2, "rules": ["Suspicious Symbols"], "timestamp": 1775802964.5693321}
+2026-04-10 12:06:04,719 - {"type": "allowed", "ip": "127.0.0.1", "score": 2, "rules": ["Suspicious Symbols"], "timestamp": 1775802964.719665}
+2026-04-10 12:06:04,882 - {"type": "allowed", "ip": "127.0.0.1", "score": 2, "rules": ["Suspicious Symbols"], "timestamp": 1775802964.8823805}
+2026-04-10 12:06:05,038 - {"type": "rate_limited", "ip": "127.0.0.1", "score": 0, "rules": [], "timestamp": 1775802965.038058}
+2026-04-10 12:06:05,212 - {"type": "rate_limited", "ip": "127.0.0.1", "score": 0, "rules": [], "timestamp": 1775802965.2119853}
+2026-04-10 12:06:05,344 - {"type": "rate_limited", "ip": "127.0.0.1", "score": 0, "rules": [], "timestamp": 1775802965.3448412}
+2026-04-10 12:06:05,565 - {"type": "rate_limited", "ip": "127.0.0.1", "score": 0, "rules": [], "timestamp": 1775802965.5657535}
+2026-04-10 12:06:21,278 - {"type": "allowed", "ip": "127.0.0.1", "score": 2, "rules": ["Suspicious Symbols"], "timestamp": 1775802981.2785666}
+2026-04-10 12:06:23,572 - {"type": "allowed", "ip": "127.0.0.1", "score": 2, "rules": ["Suspicious Symbols"], "timestamp": 1775802983.5728397}
+2026-04-10 12:06:24,504 - {"type": "allowed", "ip": "127.0.0.1", "score": 2, "rules": ["Suspicious Symbols"], "timestamp": 1775802984.5040598}
+2026-04-10 12:06:24,677 - {"type": "allowed", "ip": "127.0.0.1", "score": 2, "rules": ["Suspicious Symbols"], "timestamp": 1775802984.677771}
+2026-04-10 12:06:24,844 - {"type": "allowed", "ip": "127.0.0.1", "score": 2, "rules": ["Suspicious Symbols"], "timestamp": 1775802984.844835}
+2026-04-10 12:06:24,997 - {"type": "rate_limited", "ip": "127.0.0.1", "score": 0, "rules": [], "timestamp": 1775802984.9974444}
+2026-04-10 12:06:25,225 - {"type": "rate_limited", "ip": "127.0.0.1", "score": 0, "rules": [], "timestamp": 1775802985.225297}
+2026-04-10 12:06:25,696 - {"type": "rate_limited", "ip": "127.0.0.1", "score": 0, "rules": [], "timestamp": 1775802985.6961315}
+2026-04-10 12:06:25,846 - {"type": "rate_limited", "ip": "127.0.0.1", "score": 0, "rules": [], "timestamp": 1775802985.8469288}
+2026-04-10 22:00:00,856 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA= Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'accept': 'image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'no-cors', 'sec-fetch-dest': 'image', 'referer': 'http://127.0.0.1:8000/', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:01:31,646 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=hello Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:01:35,605 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=hello Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:01:36,037 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=hello Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:01:36,226 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=hello Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:01:36,405 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=hello Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:01:36,563 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 22:01:36,733 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 22:01:36,896 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 22:01:37,125 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 22:02:06,960 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+-- Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:02:09,420 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+-- Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:02:10,500 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+-- Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:02:10,696 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+-- Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:02:10,889 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+-- Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:02:11,057 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 22:02:11,243 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 22:02:11,428 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 22:02:11,644 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 22:03:38,696 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+-- Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:03:59,559 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+-- Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:04:00,116 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+-- Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:04:00,288 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+-- Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:04:00,457 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+-- Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:04:00,616 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+-- Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:04:03,948 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 22:09:04,713 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+-- Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:09:10,099 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+-- Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:09:12,497 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+-- Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:12:16,834 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+-- Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:12:17,058 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+-- Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:12:17,254 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+-- Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:12:57,418 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+-- Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:12:59,952 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+-- Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:13:06,765 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+ Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:13:09,144 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+ Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:13:09,322 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+ Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:13:09,509 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+ Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:13:09,672 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 22:13:09,836 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 22:13:10,013 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+ Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:13:10,230 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 22:15:02,209 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=hello Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:15:15,820 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=hello Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:15:15,976 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=hello Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:15:16,149 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=hello Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:15:16,318 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=hello Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:15:16,489 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=hello Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:15:16,632 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 22:15:16,816 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 22:15:16,988 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 22:15:17,170 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 22:15:17,341 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 22:15:17,574 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 22:15:51,004 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=hello Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:15:55,317 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+-- Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:15:59,562 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+-- Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:16:00,025 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+-- Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:16:00,251 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+-- Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:16:00,815 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 22:16:01,014 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+-- Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:16:01,219 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 22:16:02,720 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 22:16:05,861 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+-- Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:16:06,770 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 22:16:08,108 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 22:16:09,562 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=%27+OR+1%3D1+-- Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:29:32,587 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=hello Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:29:32,666 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA= Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'accept': 'image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'no-cors', 'sec-fetch-dest': 'image', 'referer': 'http://127.0.0.1:8000/test?q=hello', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:29:34,410 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=hello Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:29:34,566 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=hello Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:29:34,747 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=hello Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 22:29:34,910 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 22:29:35,072 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 22:29:35,242 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 22:29:35,457 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 23:00:47,087 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=hello Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 23:00:47,220 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=hello Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 23:00:47,448 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=hello Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 23:00:48,359 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=hello Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 23:00:48,528 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=hello Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 23:00:48,702 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 23:00:48,856 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 23:00:49,027 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 23:00:49,253 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 23:22:28,161 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA= Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'accept': 'image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'no-cors', 'sec-fetch-dest': 'image', 'referer': 'http://127.0.0.1:8000/', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 23:22:50,898 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=hello Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 23:22:51,024 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA= Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'accept': 'image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'no-cors', 'sec-fetch-dest': 'image', 'referer': 'http://127.0.0.1:8000/test?q=hello', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 23:22:52,674 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=hello Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 23:22:52,853 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=hello Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 23:22:53,030 | ALLOW | IP=127.0.0.1 | SCORE=4 | RULES=['Command Injection'] | DATA=q=hello Headers({'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="146", "Not-A.Brand";v="24", "Microsoft Edge";v="146"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,en-IN;q=0.8'}) 
+2026-04-10 23:22:53,197 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 23:22:53,359 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 23:22:53,535 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 23:22:53,682 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 23:22:53,918 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 23:22:54,366 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+2026-04-10 23:22:54,579 | RATE_LIMIT | IP=127.0.0.1 | SCORE=50 | RULES=[] | DATA=-
+\u2705 Loaded 32 security rules
+\u2705 Loaded 32 security rules
+\u2705 Loaded 32 security rules
+\u2705 Loaded 32 security rules
+\u2705 ML Anomaly Detector initialized
+\u2705 Feedback Loop initialized
+================================================================================
+\U0001f6e1\ufe0f  WAF PROXY STARTING - Production Build 3.0
+================================================================================
+Backend URL: http://127.0.0.1:8080
+Rules file: rules.json
+Log file: waf.log
+Max request size: 1048576 bytes
+Request timeout: 10s
+Rate limit: 5 requests per 10s
+Cleanup interval: 300s
+Security rules loaded: 32
+Features:
+  - ML Anomaly Detection: \u2705 ENABLED
+  - Response Sanitization: \u2705 ENABLED
+  - Feedback Loop: \u2705 ENABLED
+  - ML Model Status: Training
+\u2705 Cleanup scheduler started (interval: 300s)
+================================================================================
+\u2705 WAF PROXY READY - Monitoring traffic
+================================================================================
+{"timestamp": "2026-04-10T18:44:19.183385", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 1.41, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 30 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+{"timestamp": "2026-04-10T18:44:28.261268", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 0.88, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 30 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+{"timestamp": "2026-04-10T18:48:03.550424", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 1.72, "status_code": 0}
+{"timestamp": "2026-04-10T18:48:03.553203", "type": "AUTO_BANNED", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 1.72, "status_code": 0}
+[AUTO_BANNED] 127.0.0.1 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+{"timestamp": "2026-04-10T18:48:04.636754", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:48:49.607585", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-10T18:48:49.683444", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.04, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:48:55.330599", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.06, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-10T18:48:55.381814", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:49:14.638189", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-10T18:49:14.696711", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:49:14.819326", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-10T18:49:14.888774", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:49:14.978425", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-10T18:49:15.059430", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:49:15.141346", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-10T18:49:15.208773", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:49:15.311653", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-10T18:49:15.389498", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:49:15.469818", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-10T18:49:15.530954", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:49:15.638034", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-10T18:49:15.721396", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:49:15.820874", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-10T18:49:15.878664", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:49:15.980312", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-10T18:49:16.047270", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:49:16.169407", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-10T18:49:16.234831", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:49:16.325848", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-10T18:49:16.381276", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.04, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:49:16.528028", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-10T18:49:16.593363", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:49:16.703461", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.04, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-10T18:49:16.785295", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:49:16.876255", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-10T18:49:16.963769", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:49:17.057521", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-10T18:49:17.127858", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:49:17.228749", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-10T18:49:17.318467", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:49:17.405403", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-10T18:49:17.488424", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:49:17.570023", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-10T18:49:17.657165", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:49:17.749847", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-10T18:49:17.809371", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:49:17.984376", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-10T18:49:18.073179", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:49:49.122303", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.07, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-10T18:49:49.172688", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:49:50.030578", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.06, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-10T18:49:50.073199", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+\u2705 Loaded 32 security rules
+\u2705 ML Anomaly Detector initialized
+Loaded feedback from feedback_patterns.json
+\u2705 Feedback Loop initialized
+================================================================================
+\U0001f6e1\ufe0f  WAF PROXY STARTING - Production Build 3.0
+================================================================================
+Backend URL: http://127.0.0.1:8080
+Rules file: rules.json
+Log file: waf.log
+Max request size: 1048576 bytes
+Request timeout: 10s
+Rate limit: 5 requests per 10s
+Cleanup interval: 300s
+Security rules loaded: 32
+Features:
+  - ML Anomaly Detection: \u2705 ENABLED
+  - Response Sanitization: \u2705 ENABLED
+  - Feedback Loop: \u2705 ENABLED
+  - ML Model Status: Training
+\u2705 Cleanup scheduler started (interval: 300s)
+================================================================================
+\u2705 WAF PROXY READY - Monitoring traffic
+================================================================================
+{"timestamp": "2026-04-10T18:51:32.588053", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.04, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:56:26.144891", "type": "BLOCK", "ip": "127.0.0.1", "path": "admin/unblock-ip/127.0.0.1", "score": 15, "rules": ["SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 5.53, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 15 - Rules: ['SQL Injection - Auth Bypass', 'Command Injection - Shell Operators']
+{"timestamp": "2026-04-10T18:56:26.223489", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 2.23, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 30 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+{"timestamp": "2026-04-10T18:56:39.229214", "type": "BLOCK", "ip": "127.0.0.1", "path": "admin/unblock-ip/127.0.0.1", "score": 15, "rules": ["SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 3.9, "status_code": 0}
+{"timestamp": "2026-04-10T18:56:39.232954", "type": "AUTO_BANNED", "ip": "127.0.0.1", "path": "admin/unblock-ip/127.0.0.1", "score": 15, "rules": ["SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 3.9, "status_code": 0}
+[AUTO_BANNED] 127.0.0.1 - Rules: ['SQL Injection - Auth Bypass', 'Command Injection - Shell Operators']
+{"timestamp": "2026-04-10T18:56:39.278889", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.04, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:56:46.112565", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "admin", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /admin
+{"timestamp": "2026-04-10T18:56:46.173250", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.16, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:56:51.675964", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "admin", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /admin
+{"timestamp": "2026-04-10T18:56:51.719969", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:57:31.342960", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "admin", "score": 100, "rules": [], "duration_ms": 0.04, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /admin
+{"timestamp": "2026-04-10T18:57:31.388306", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:57:34.582522", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "admin", "score": 100, "rules": [], "duration_ms": 0.04, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /admin
+{"timestamp": "2026-04-10T18:57:34.645610", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+\U0001f6e1\ufe0f  WAF PROXY SHUTTING DOWN
+Performing final cleanup...
+Feedback analysis: {'total_blocked_patterns': 4, 'total_blocks': 20, 'patterns_ready_for_rule': 0, 'suggested_rules_pending': 0, 'most_common_blocks': {'SQL Injection - Auth Bypass': 6, 'Command Injection - Shell Operators': 6, 'SQL Injection - Comment Obfuscation': 4, 'SSRF - Internal Network': 4}}
+\u2705 WAF PROXY STOPPED
+\u2705 Loaded 32 security rules
+\u2705 ML Anomaly Detector initialized
+Loaded feedback from feedback_patterns.json
+\u2705 Feedback Loop initialized
+================================================================================
+\U0001f6e1\ufe0f  WAF PROXY STARTING - Production Build 3.0
+================================================================================
+Backend URL: http://127.0.0.1:8080
+Rules file: rules.json
+Log file: waf.log
+Max request size: 1048576 bytes
+Request timeout: 10s
+Rate limit: 5 requests per 10s
+Cleanup interval: 300s
+Security rules loaded: 32
+Features:
+  - ML Anomaly Detection: \u2705 ENABLED
+  - Response Sanitization: \u2705 ENABLED
+  - Feedback Loop: \u2705 ENABLED
+  - ML Model Status: Training
+\u2705 Cleanup scheduler started (interval: 300s)
+================================================================================
+\u2705 WAF PROXY READY - Monitoring traffic
+================================================================================
+{"timestamp": "2026-04-10T18:58:40.274891", "type": "BLOCK", "ip": "127.0.0.1", "path": "admin", "score": 15, "rules": ["SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 2.46, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 15 - Rules: ['SQL Injection - Auth Bypass', 'Command Injection - Shell Operators']
+{"timestamp": "2026-04-10T18:58:40.321279", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 1.57, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 30 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+{"timestamp": "2026-04-10T18:58:50.739459", "type": "BLOCK", "ip": "127.0.0.1", "path": "admin", "score": 15, "rules": ["SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 1.19, "status_code": 0}
+{"timestamp": "2026-04-10T18:58:50.741231", "type": "AUTO_BANNED", "ip": "127.0.0.1", "path": "admin", "score": 15, "rules": ["SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 1.19, "status_code": 0}
+[AUTO_BANNED] 127.0.0.1 - Rules: ['SQL Injection - Auth Bypass', 'Command Injection - Shell Operators']
+{"timestamp": "2026-04-10T18:58:50.785432", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:58:59.090455", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.05, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T18:59:05.685390", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "admin", "score": 100, "rules": [], "duration_ms": 0.04, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /admin
+{"timestamp": "2026-04-10T18:59:05.751928", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T19:00:26.223429", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "admin", "score": 100, "rules": [], "duration_ms": 0.04, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /admin
+{"timestamp": "2026-04-10T19:00:26.275178", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T19:00:27.349183", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "admin", "score": 100, "rules": [], "duration_ms": 0.01, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /admin
+{"timestamp": "2026-04-10T19:00:27.394636", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T19:00:27.516849", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "admin", "score": 100, "rules": [], "duration_ms": 0.01, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /admin
+{"timestamp": "2026-04-10T19:00:27.559108", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T19:00:27.712199", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "admin", "score": 100, "rules": [], "duration_ms": 0.01, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /admin
+{"timestamp": "2026-04-10T19:00:27.753383", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T19:00:27.884516", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "admin", "score": 100, "rules": [], "duration_ms": 0.04, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /admin
+{"timestamp": "2026-04-10T19:00:27.931144", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.01, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T19:00:28.046264", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "admin", "score": 100, "rules": [], "duration_ms": 0.01, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /admin
+{"timestamp": "2026-04-10T19:00:28.086347", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T19:00:28.205769", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "admin", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /admin
+{"timestamp": "2026-04-10T19:00:28.248756", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T19:00:28.373930", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "admin", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /admin
+{"timestamp": "2026-04-10T19:00:28.416903", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T19:00:28.603308", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "admin", "score": 100, "rules": [], "duration_ms": 0.01, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /admin
+{"timestamp": "2026-04-10T19:00:28.647418", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.05, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T19:00:39.788011", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-10T19:00:39.857914", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T19:00:41.518671", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.01, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-10T19:00:41.563020", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T19:01:49.523597", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "admin", "score": 100, "rules": [], "duration_ms": 0.05, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /admin
+{"timestamp": "2026-04-10T19:01:49.683208", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T19:02:58.430547", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "admin/unblock-ip/127.0.0.1", "score": 100, "rules": [], "duration_ms": 0.05, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /admin/unblock-ip/127.0.0.1
+{"timestamp": "2026-04-10T19:03:10.262617", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "admin/unblock-ip/127.0.0.1", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /admin/unblock-ip/127.0.0.1
+{"timestamp": "2026-04-10T19:03:46.477881", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "admin", "score": 100, "rules": [], "duration_ms": 0.04, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /admin
+{"timestamp": "2026-04-10T19:03:46.519409", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T19:03:46.899984", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "admin", "score": 100, "rules": [], "duration_ms": 0.04, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /admin
+{"timestamp": "2026-04-10T19:03:46.943085", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T19:04:20.087313", "type": "ALLOW", "ip": "127.0.0.1", "path": "admin/unblock-ip/127.0.0.1", "score": 0, "rules": [], "duration_ms": 85.93, "status_code": 404}
+[ALLOW] 127.0.0.1 POST /admin/unblock-ip/127.0.0.1 -> 404 (score: 0, duration: 0.09s)
+\U0001f6e1\ufe0f  WAF PROXY SHUTTING DOWN
+Performing final cleanup...
+Feedback analysis: {'total_blocked_patterns': 4, 'total_blocks': 28, 'patterns_ready_for_rule': 0, 'suggested_rules_pending': 0, 'most_common_blocks': {'SQL Injection - Auth Bypass': 9, 'Command Injection - Shell Operators': 9, 'SQL Injection - Comment Obfuscation': 5, 'SSRF - Internal Network': 5}}
+\u2705 WAF PROXY STOPPED
+\u2705 Loaded 32 security rules
+\u2705 ML Anomaly Detector initialized
+Loaded feedback from feedback_patterns.json
+\u2705 Feedback Loop initialized
+================================================================================
+\U0001f6e1\ufe0f  WAF PROXY STARTING - Production Build 3.0
+================================================================================
+Backend URL: http://127.0.0.1:8080
+Rules file: rules.json
+Log file: waf.log
+Max request size: 1048576 bytes
+Request timeout: 10s
+Rate limit: 5 requests per 10s
+Cleanup interval: 300s
+Security rules loaded: 32
+Features:
+  - ML Anomaly Detection: \u2705 ENABLED
+  - Response Sanitization: \u2705 ENABLED
+  - Feedback Loop: \u2705 ENABLED
+  - ML Model Status: Training
+\u2705 Cleanup scheduler started (interval: 300s)
+================================================================================
+\u2705 WAF PROXY READY - Monitoring traffic
+================================================================================
+{"timestamp": "2026-04-10T19:27:10.487849", "type": "BLOCK", "ip": "127.0.0.1", "path": "admin", "score": 15, "rules": ["SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 2.71, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 15 - Rules: ['SQL Injection - Auth Bypass', 'Command Injection - Shell Operators']
+{"timestamp": "2026-04-10T19:27:10.553992", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 1.01, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 30 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+{"timestamp": "2026-04-10T19:27:19.228475", "type": "BLOCK", "ip": "127.0.0.1", "path": "admin", "score": 15, "rules": ["SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 0.94, "status_code": 0}
+{"timestamp": "2026-04-10T19:27:19.229902", "type": "AUTO_BANNED", "ip": "127.0.0.1", "path": "admin", "score": 15, "rules": ["SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 0.94, "status_code": 0}
+[AUTO_BANNED] 127.0.0.1 - Rules: ['SQL Injection - Auth Bypass', 'Command Injection - Shell Operators']
+{"timestamp": "2026-04-10T19:27:19.305762", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+\u2705 IP 127.0.0.1 unblocked by admin
+{"timestamp": "2026-04-10T19:31:29.512594", "type": "BLOCK", "ip": "127.0.0.1", "path": "test", "score": 15, "rules": ["SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 2.22, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 15 - Rules: ['SQL Injection - Auth Bypass', 'Command Injection - Shell Operators']
+{"timestamp": "2026-04-10T19:31:29.568025", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 1.67, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 30 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+{"timestamp": "2026-04-10T19:31:35.228238", "type": "BLOCK", "ip": "127.0.0.1", "path": "test", "score": 15, "rules": ["SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 1.09, "status_code": 0}
+{"timestamp": "2026-04-10T19:31:35.229818", "type": "AUTO_BANNED", "ip": "127.0.0.1", "path": "test", "score": 15, "rules": ["SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 1.09, "status_code": 0}
+[AUTO_BANNED] 127.0.0.1 - Rules: ['SQL Injection - Auth Bypass', 'Command Injection - Shell Operators']
+{"timestamp": "2026-04-10T19:31:35.282792", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T19:31:35.884546", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-10T19:31:35.933289", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T19:31:40.291711", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-10T19:31:40.340962", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+\u2705 IP 127.0.0.1 unblocked by admin
+\U0001f6e1\ufe0f  WAF PROXY SHUTTING DOWN
+Performing final cleanup...
+Feedback analysis: {'total_blocked_patterns': 4, 'total_blocks': 44, 'patterns_ready_for_rule': 2, 'suggested_rules_pending': 24, 'most_common_blocks': {'SQL Injection - Auth Bypass': 15, 'Command Injection - Shell Operators': 15, 'SQL Injection - Comment Obfuscation': 7, 'SSRF - Internal Network': 7}}
+\u2705 WAF PROXY STOPPED
+\u2705 Loaded 32 security rules
+\u2705 ML Anomaly Detector initialized
+Loaded feedback from feedback_patterns.json
+\u2705 Feedback Loop initialized
+================================================================================
+\U0001f6e1\ufe0f  WAF PROXY STARTING - Production Build 3.0
+================================================================================
+Backend URL: http://127.0.0.1:8080
+Rules file: rules.json
+Log file: waf.log
+Max request size: 1048576 bytes
+Request timeout: 10s
+Rate limit: 5 requests per 10s
+Cleanup interval: 300s
+Security rules loaded: 32
+Features:
+  - ML Anomaly Detection: \u2705 ENABLED
+  - Response Sanitization: \u2705 ENABLED
+  - Feedback Loop: \u2705 ENABLED
+  - ML Model Status: Training
+\u2705 Cleanup scheduler started (interval: 300s)
+================================================================================
+\u2705 WAF PROXY READY - Monitoring traffic
+================================================================================
+{"timestamp": "2026-04-10T19:47:25.450354", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 2.28, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 30 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+\U0001f6e1\ufe0f  WAF PROXY SHUTTING DOWN
+Performing final cleanup...
+Feedback analysis: {'total_blocked_patterns': 4, 'total_blocks': 48, 'patterns_ready_for_rule': 2, 'suggested_rules_pending': 30, 'most_common_blocks': {'SQL Injection - Auth Bypass': 16, 'Command Injection - Shell Operators': 16, 'SQL Injection - Comment Obfuscation': 8, 'SSRF - Internal Network': 8}}
+\u2705 WAF PROXY STOPPED
+\u2705 Loaded 32 security rules
+\u2705 ML Anomaly Detector initialized
+Loaded feedback from feedback_patterns.json
+\u2705 Feedback Loop initialized
+================================================================================
+\U0001f6e1\ufe0f  WAF PROXY STARTING - Production Build 3.0
+================================================================================
+Backend URL: http://127.0.0.1:8080
+Rules file: rules.json
+Log file: waf.log
+Max request size: 1048576 bytes
+Request timeout: 10s
+Rate limit: 5 requests per 10s
+Cleanup interval: 300s
+Security rules loaded: 32
+Features:
+  - ML Anomaly Detection: \u2705 ENABLED
+  - Response Sanitization: \u2705 ENABLED
+  - Feedback Loop: \u2705 ENABLED
+  - ML Model Status: Training
+\u2705 Cleanup scheduler started (interval: 300s)
+================================================================================
+\u2705 WAF PROXY READY - Monitoring traffic
+================================================================================
+{"timestamp": "2026-04-10T19:49:03.152347", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 0.76, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 30 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+{"timestamp": "2026-04-10T19:49:05.128959", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 1.5, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 30 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+{"timestamp": "2026-04-10T19:49:05.294861", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 1.09, "status_code": 0}
+{"timestamp": "2026-04-10T19:49:05.297355", "type": "AUTO_BANNED", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 1.09, "status_code": 0}
+[AUTO_BANNED] 127.0.0.1 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+{"timestamp": "2026-04-10T19:49:05.467004", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T19:49:05.632510", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T19:49:05.792138", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T19:49:05.964248", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.08, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T19:49:06.125576", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.01, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T19:49:06.293014", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T19:49:06.453782", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T19:49:06.641707", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T19:49:06.805155", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.04, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T19:49:06.972592", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-10T19:49:07.185024", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+\U0001f6e1\ufe0f  WAF PROXY SHUTTING DOWN
+Performing final cleanup...
+Feedback analysis: {'total_blocked_patterns': 4, 'total_blocks': 60, 'patterns_ready_for_rule': 4, 'suggested_rules_pending': 42, 'most_common_blocks': {'SQL Injection - Auth Bypass': 19, 'Command Injection - Shell Operators': 19, 'SQL Injection - Comment Obfuscation': 11, 'SSRF - Internal Network': 11}}
+\u2705 WAF PROXY STOPPED
+\u2705 Loaded 32 security rules
+\u2705 ML Anomaly Detector initialized
+Loaded feedback from feedback_patterns.json
+\u2705 Feedback Loop initialized
+================================================================================
+\U0001f6e1\ufe0f  WAF PROXY STARTING - Production Build 3.0
+================================================================================
+Backend URL: http://127.0.0.1:8080
+Rules file: rules.json
+Log file: waf.log
+Max request size: 1048576 bytes
+Request timeout: 10s
+Rate limit: 5 requests per 10s
+Cleanup interval: 300s
+Security rules loaded: 32
+Features:
+  - ML Anomaly Detection: \u2705 ENABLED
+  - Response Sanitization: \u2705 ENABLED
+  - Feedback Loop: \u2705 ENABLED
+  - ML Model Status: Training
+\u2705 Cleanup scheduler started (interval: 300s)
+================================================================================
+\u2705 WAF PROXY READY - Monitoring traffic
+================================================================================
+{"timestamp": "2026-04-11T03:01:11.569984", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 1.64, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 30 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+{"timestamp": "2026-04-11T03:06:31.143025", "type": "BLOCK", "ip": "127.0.0.1", "path": "search", "score": 30, "rules": ["SQL Injection - Basic Keywords", "SQL Injection - Auth Bypass", "SQL Injection - Union Select", "Command Injection - Shell Operators"], "duration_ms": 16.35, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 30 - Rules: ['SQL Injection - Basic Keywords', 'SQL Injection - Auth Bypass', 'SQL Injection - Union Select', 'Command Injection - Shell Operators']
+{"timestamp": "2026-04-11T03:06:31.435566", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 45, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "SQL Injection - Union Select", "SQL Injection - Encoded", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 1.21, "status_code": 0}
+{"timestamp": "2026-04-11T03:06:31.454695", "type": "AUTO_BANNED", "ip": "127.0.0.1", "path": "favicon.ico", "score": 45, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "SQL Injection - Union Select", "SQL Injection - Encoded", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 1.21, "status_code": 0}
+[AUTO_BANNED] 127.0.0.1 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'SQL Injection - Union Select', 'SQL Injection - Encoded', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+{"timestamp": "2026-04-11T03:07:45.317484", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "search", "score": 100, "rules": [], "duration_ms": 0.1, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /search
+{"timestamp": "2026-04-11T03:07:45.414571", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.08, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T03:11:01.085085", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "search", "score": 100, "rules": [], "duration_ms": 0.08, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /search
+{"timestamp": "2026-04-11T03:11:01.145237", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+\u2705 Loaded 32 security rules
+\u2705 ML Anomaly Detector initialized
+Loaded feedback from feedback_patterns.json
+\u2705 Feedback Loop initialized
+================================================================================
+\U0001f6e1\ufe0f  WAF PROXY STARTING - Production Build 3.0
+================================================================================
+Backend URL: http://127.0.0.1:8080
+Rules file: rules.json
+Log file: waf.log
+Max request size: 1048576 bytes
+Request timeout: 10s
+Rate limit: 5 requests per 10s
+Cleanup interval: 300s
+Security rules loaded: 32
+Features:
+  - ML Anomaly Detection: \u2705 ENABLED
+  - Response Sanitization: \u2705 ENABLED
+  - Feedback Loop: \u2705 ENABLED
+  - ML Model Status: Training
+\u2705 Cleanup scheduler started (interval: 300s)
+================================================================================
+\u2705 WAF PROXY READY - Monitoring traffic
+================================================================================
+{"timestamp": "2026-04-11T04:28:46.072101", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 1.54, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 30 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+{"timestamp": "2026-04-11T04:55:39.436279", "type": "BLOCK", "ip": "127.0.0.1", "path": "test", "score": 15, "rules": ["SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 208.23, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 15 - Rules: ['SQL Injection - Auth Bypass', 'Command Injection - Shell Operators']
+{"timestamp": "2026-04-11T04:55:39.509681", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 35, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "SQL Injection - Encoded", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 2.2, "status_code": 0}
+{"timestamp": "2026-04-11T04:55:39.532367", "type": "AUTO_BANNED", "ip": "127.0.0.1", "path": "favicon.ico", "score": 35, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "SQL Injection - Encoded", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 2.2, "status_code": 0}
+[AUTO_BANNED] 127.0.0.1 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'SQL Injection - Encoded', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+{"timestamp": "2026-04-11T04:56:16.574742", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:02:41.617329", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 29.99, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 30 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+{"timestamp": "2026-04-11T05:05:20.442123", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 1.29, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 30 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+{"timestamp": "2026-04-11T05:19:10.281967", "type": "BLOCK", "ip": "127.0.0.1", "path": "test", "score": 20, "rules": ["SQL Injection - Basic Keywords", "SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 115.28, "status_code": 0}
+{"timestamp": "2026-04-11T05:19:10.292811", "type": "AUTO_BANNED", "ip": "127.0.0.1", "path": "test", "score": 20, "rules": ["SQL Injection - Basic Keywords", "SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 115.28, "status_code": 0}
+[AUTO_BANNED] 127.0.0.1 - Rules: ['SQL Injection - Basic Keywords', 'SQL Injection - Auth Bypass', 'Command Injection - Shell Operators']
+{"timestamp": "2026-04-11T05:19:10.401980", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:26:39.897195", "type": "BLOCK", "ip": "127.0.0.1", "path": "test", "score": 15, "rules": ["SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 128.73, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 15 - Rules: ['SQL Injection - Auth Bypass', 'Command Injection - Shell Operators']
+{"timestamp": "2026-04-11T05:26:40.042444", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 1.88, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 30 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+{"timestamp": "2026-04-11T05:26:47.818141", "type": "BLOCK", "ip": "127.0.0.1", "path": "test", "score": 15, "rules": ["SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 1.53, "status_code": 0}
+{"timestamp": "2026-04-11T05:26:47.819514", "type": "AUTO_BANNED", "ip": "127.0.0.1", "path": "test", "score": 15, "rules": ["SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 1.53, "status_code": 0}
+[AUTO_BANNED] 127.0.0.1 - Rules: ['SQL Injection - Auth Bypass', 'Command Injection - Shell Operators']
+{"timestamp": "2026-04-11T05:26:47.878979", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:26:52.125171", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-11T05:26:52.185006", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+\u2705 IP 127.0.0.1 unblocked by admin
+{"timestamp": "2026-04-11T05:27:16.963595", "type": "BLOCK", "ip": "127.0.0.1", "path": "test", "score": 15, "rules": ["SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 2.47, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 15 - Rules: ['SQL Injection - Auth Bypass', 'Command Injection - Shell Operators']
+{"timestamp": "2026-04-11T05:27:17.023805", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 1.05, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 30 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+{"timestamp": "2026-04-11T05:27:24.889159", "type": "BLOCK", "ip": "127.0.0.1", "path": "test", "score": 15, "rules": ["SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 2.61, "status_code": 0}
+{"timestamp": "2026-04-11T05:27:24.891419", "type": "AUTO_BANNED", "ip": "127.0.0.1", "path": "test", "score": 15, "rules": ["SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 2.61, "status_code": 0}
+[AUTO_BANNED] 127.0.0.1 - Rules: ['SQL Injection - Auth Bypass', 'Command Injection - Shell Operators']
+{"timestamp": "2026-04-11T05:27:24.938621", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:27:26.234231", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-11T05:27:26.277396", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:27:28.567606", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-11T05:27:28.615037", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.06, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:27:29.182538", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-11T05:27:29.229407", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:27:29.360999", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-11T05:27:29.418383", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:27:29.533723", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-11T05:27:29.578865", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:27:29.755965", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-11T05:27:29.803546", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.01, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+\u2705 IP 127.0.0.1 unblocked by admin
+{"timestamp": "2026-04-11T05:30:38.997518", "type": "BLOCK", "ip": "127.0.0.1", "path": "test", "score": 15, "rules": ["SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 3.53, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 15 - Rules: ['SQL Injection - Auth Bypass', 'Command Injection - Shell Operators']
+{"timestamp": "2026-04-11T05:30:39.062026", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 1.66, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 30 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+{"timestamp": "2026-04-11T05:30:41.599789", "type": "BLOCK", "ip": "127.0.0.1", "path": "test", "score": 15, "rules": ["SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 4.78, "status_code": 0}
+{"timestamp": "2026-04-11T05:30:41.603439", "type": "AUTO_BANNED", "ip": "127.0.0.1", "path": "test", "score": 15, "rules": ["SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 4.78, "status_code": 0}
+[AUTO_BANNED] 127.0.0.1 - Rules: ['SQL Injection - Auth Bypass', 'Command Injection - Shell Operators']
+{"timestamp": "2026-04-11T05:30:41.646939", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:30:42.781521", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-11T05:30:42.832583", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:30:44.650208", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.01, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-11T05:30:44.704451", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:31:22.279694", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.04, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-11T05:31:22.365521", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:31:24.691280", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-11T05:31:24.735950", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+\u2705 IP 127.0.0.1 unblocked by admin
+\u2705 IP 127.0.0.1 unblocked by admin
+{"timestamp": "2026-04-11T05:31:44.379839", "type": "BLOCK", "ip": "127.0.0.1", "path": "test", "score": 15, "rules": ["SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 2.44, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 15 - Rules: ['SQL Injection - Auth Bypass', 'Command Injection - Shell Operators']
+{"timestamp": "2026-04-11T05:31:44.458235", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 1.51, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 30 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+{"timestamp": "2026-04-11T05:39:27.114512", "type": "BLOCK", "ip": "127.0.0.1", "path": "test", "score": 15, "rules": ["SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 118.27, "status_code": 0}
+{"timestamp": "2026-04-11T05:39:27.155947", "type": "AUTO_BANNED", "ip": "127.0.0.1", "path": "test", "score": 15, "rules": ["SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 118.27, "status_code": 0}
+[AUTO_BANNED] 127.0.0.1 - Rules: ['SQL Injection - Auth Bypass', 'Command Injection - Shell Operators']
+{"timestamp": "2026-04-11T05:39:27.295927", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:39:47.987126", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-11T05:39:48.049220", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+\u2705 IP 127.0.0.1 unblocked by admin
+\u2705 IP 127.0.0.1 unblocked by admin
+\u2705 IP 127.0.0.1 unblocked by admin
+{"timestamp": "2026-04-11T05:49:39.175892", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 3.42, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 30 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+{"timestamp": "2026-04-11T05:49:41.590513", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 0.73, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 30 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+{"timestamp": "2026-04-11T05:49:42.255416", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 0.87, "status_code": 0}
+{"timestamp": "2026-04-11T05:49:42.260024", "type": "AUTO_BANNED", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 0.87, "status_code": 0}
+[AUTO_BANNED] 127.0.0.1 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+{"timestamp": "2026-04-11T05:49:42.442012", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:49:42.642586", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:49:42.968675", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:49:45.574349", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.04, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:49:45.785960", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:49:46.452242", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.01, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:49:46.610215", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:49:46.807278", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:49:46.985295", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:49:47.165292", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.04, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:49:47.336832", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:49:47.511213", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:49:47.676943", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:49:47.870465", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:49:48.035595", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:49:48.222199", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:49:48.423356", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:49:50.706786", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:49:57.803393", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.05, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+\u2705 IP 127.0.0.1 unblocked by admin
+{"timestamp": "2026-04-11T05:50:15.766799", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 0.97, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 30 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+{"timestamp": "2026-04-11T05:50:18.145081", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 1.6, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 30 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+{"timestamp": "2026-04-11T05:50:22.725285", "type": "BLOCK", "ip": "127.0.0.1", "path": "admin", "score": 15, "rules": ["SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 2.97, "status_code": 0}
+{"timestamp": "2026-04-11T05:50:22.727997", "type": "AUTO_BANNED", "ip": "127.0.0.1", "path": "admin", "score": 15, "rules": ["SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 2.97, "status_code": 0}
+[AUTO_BANNED] 127.0.0.1 - Rules: ['SQL Injection - Auth Bypass', 'Command Injection - Shell Operators']
+{"timestamp": "2026-04-11T05:50:22.776374", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:50:26.320107", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.08, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:50:32.888398", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "admin", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /admin
+{"timestamp": "2026-04-11T05:50:32.943658", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T05:50:35.247540", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "admin", "score": 100, "rules": [], "duration_ms": 0.04, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /admin
+{"timestamp": "2026-04-11T05:50:35.296011", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+\U0001f6e1\ufe0f  WAF PROXY SHUTTING DOWN
+Performing final cleanup...
+Feedback analysis: {'total_blocked_patterns': 7, 'total_blocks': 150, 'patterns_ready_for_rule': 4, 'suggested_rules_pending': 318, 'most_common_blocks': {'SQL Injection - Auth Bypass': 46, 'Command Injection - Shell Operators': 46, 'SQL Injection - Comment Obfuscation': 26, 'SSRF - Internal Network': 26, 'SQL Injection - Basic Keywords': 2, 'SQL Injection - Union Select': 2, 'SQL Injection - Encoded': 2}}
+\u2705 WAF PROXY STOPPED
+\u2705 Loaded 32 security rules
+\u2705 ML Anomaly Detector initialized
+Loaded feedback from feedback_patterns.json
+\u2705 Feedback Loop initialized
+================================================================================
+\U0001f6e1\ufe0f  WAF PROXY STARTING - Production Build 3.0
+================================================================================
+Backend URL: http://127.0.0.1:8080
+Rules file: rules.json
+Log file: waf.log
+Max request size: 1048576 bytes
+Request timeout: 10s
+Rate limit: 5 requests per 10s
+Cleanup interval: 300s
+Security rules loaded: 32
+Features:
+  - ML Anomaly Detection: \u2705 ENABLED
+  - Response Sanitization: \u2705 ENABLED
+  - Feedback Loop: \u2705 ENABLED
+  - ML Model Status: Training
+\u2705 Cleanup scheduler started (interval: 300s)
+================================================================================
+\u2705 WAF PROXY READY - Monitoring traffic
+================================================================================
+{"timestamp": "2026-04-11T06:18:31.327483", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 2.33, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 30 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+{"timestamp": "2026-04-11T06:18:52.071873", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 3.08, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 30 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+\u2705 IP 127.0.0.1 unblocked by admin
+{"timestamp": "2026-04-11T06:25:05.198249", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 30, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 2.62, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 30 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+{"timestamp": "2026-04-11T06:25:44.890184", "type": "BLOCK", "ip": "127.0.0.1", "path": "test", "score": 15, "rules": ["SQL Injection - Auth Bypass", "Command Injection - Shell Operators"], "duration_ms": 3.29, "status_code": 0}
+[BLOCKED] 127.0.0.1 - Score: 15 - Rules: ['SQL Injection - Auth Bypass', 'Command Injection - Shell Operators']
+{"timestamp": "2026-04-11T06:25:44.976111", "type": "BLOCK", "ip": "127.0.0.1", "path": "favicon.ico", "score": 35, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "SQL Injection - Encoded", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 5.86, "status_code": 0}
+{"timestamp": "2026-04-11T06:25:44.982515", "type": "AUTO_BANNED", "ip": "127.0.0.1", "path": "favicon.ico", "score": 35, "rules": ["SQL Injection - Auth Bypass", "SQL Injection - Comment Obfuscation", "SQL Injection - Encoded", "Command Injection - Shell Operators", "SSRF - Internal Network"], "duration_ms": 5.86, "status_code": 0}
+[AUTO_BANNED] 127.0.0.1 - Rules: ['SQL Injection - Auth Bypass', 'SQL Injection - Comment Obfuscation', 'SQL Injection - Encoded', 'Command Injection - Shell Operators', 'SSRF - Internal Network']
+{"timestamp": "2026-04-11T06:25:46.775443", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.02, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-11T06:25:46.827872", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.03, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+{"timestamp": "2026-04-11T06:25:47.166035", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "test", "score": 100, "rules": [], "duration_ms": 0.1, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /test
+{"timestamp": "2026-04-11T06:25:47.214102", "type": "BLOCKED_IP", "ip": "127.0.0.1", "path": "favicon.ico", "score": 100, "rules": [], "duration_ms": 0.07, "status_code": 0}
+[BLOCKED_IP] 127.0.0.1 -> /favicon.ico
+\U0001f6e1\ufe0f  WAF PROXY SHUTTING DOWN
+Performing final cleanup...
+Feedback analysis: {'total_blocked_patterns': 7, 'total_blocks': 169, 'patterns_ready_for_rule': 4, 'suggested_rules_pending': 378, 'most_common_blocks': {'SQL Injection - Auth Bypass': 51, 'Command Injection - Shell Operators': 51, 'SQL Injection - Comment Obfuscation': 30, 'SSRF - Internal Network': 30, 'SQL Injection - Encoded': 3, 'SQL Injection - Basic Keywords': 2, 'SQL Injection - Union Select': 2}}
+\u2705 WAF PROXY STOPPED

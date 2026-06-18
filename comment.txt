@@ -1,0 +1,17 @@
+# Get WAF status
+curl http://localhost:8000/admin/status
+
+# Get blocked IPs
+curl http://localhost:8000/admin/blocked-ips
+
+# Get ML status
+curl http://localhost:8000/admin/ml-status
+
+# Get feedback analysis
+curl http://localhost:8000/admin/feedback-analysis
+
+# Approve a suggested rule
+curl -X POST http://localhost:8000/admin/approve-rule/0
+
+# Reject a suggested rule
+curl -X POST http://localhost:8000/admin/reject-rule/0
